@@ -18,8 +18,8 @@
 
 ## 👋 About Me
 
-I am a Computer Science Engineering student passionate about
-technology, problem solving, and building practical software solutions.
+I am a Computer Science Engineering student passionate about technology,
+problem solving, and building practical software solutions.
 
 My main areas of interest are **Cybersecurity, Artificial Intelligence,
 and Software Development**.
@@ -27,13 +27,17 @@ and Software Development**.
 I enjoy learning new technologies, working on projects, and improving
 my programming and problem-solving skills through hands-on practice.
 
-### `> whoami`
+### 💡 Professional Snapshot
 
-```text
-Role        : Computer Science Engineering Student
-Interests   : Cybersecurity • Artificial Intelligence • Software Development
-Focus       : Problem Solving • Programming • Building Projects
-Status      : Learning • Building • Exploring---
+- 🎓 **Role:** Computer Science Engineering Student
+- 🔐 **Interests:** Cybersecurity, Artificial Intelligence & Software Development
+- 💻 **Programming:** C++, Python
+- 🌐 **Web:** HTML, CSS, JavaScript
+- 🗄️ **Database & Cloud:** MySQL, Firebase
+- 🛠️ **Tools:** Git, GitHub
+- 🚀 **Focus:** Building projects and strengthening technical skills
+
+---
 
 ## ⚡ Technical Skills
 
@@ -59,7 +63,9 @@ Status      : Learning • Building • Exploring---
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=git,github">
-</p>---
+</p>
+
+---
 
 ## 🔐 Areas of Interest
 
@@ -70,8 +76,8 @@ Status      : Learning • Building • Exploring---
 
 ### 🔒 Cybersecurity
 
-Interested in cybersecurity, secure systems, networking, and
-learning how to protect applications and data.
+Interested in cybersecurity, secure systems, networking, and learning
+how to protect applications and data.
 
 </td>
 
@@ -95,6 +101,7 @@ software applications.
 
 </tr>
 </table>
+
 ---
 
 ## 🚀 Featured Projects
@@ -162,6 +169,7 @@ user-friendly interfaces.
 <img src="https://github-readme-stats.vercel.app/api?username=riddhigiri2008&show_icons=true&hide_border=true&theme=transparent">
 
 </div>
+
 ---
 
 ## 📈 GitHub Contribution Activity
@@ -171,6 +179,7 @@ user-friendly interfaces.
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=riddhigiri2008&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Activity">
 
 </div>
+
 ---
 
 ## 🌱 Currently Learning
@@ -181,6 +190,7 @@ user-friendly interfaces.
 • `Software Development`
 
 </div>
+
 ---
 
 ## 🎯 Goals
@@ -193,6 +203,7 @@ user-friendly interfaces.
 - Improve web development skills
 - Contribute to open-source projects
 - Participate in hackathons and technical events
+
 ---
 
 ## 🧰 Tools & Platforms
@@ -202,6 +213,7 @@ user-friendly interfaces.
 <img src="https://skillicons.dev/icons?i=git,github,vscode">
 
 </div>
+
 ---
 
 ## 📫 Connect With Me
@@ -213,6 +225,7 @@ user-friendly interfaces.
 </a>
 
 </div>
+
 ---
 
 <div align="center">
