@@ -1,10 +1,6 @@
 <div align="center">
 
-# RIDDHI GIRI
-
-### Computer Science Engineering Student
-
-**Cybersecurity • Artificial Intelligence • Software Development**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:7C3AED&height=200&section=header&text=RIDDHI%20GIRI&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Artificial%20Intelligence%20%7C%20Software%20Development&descAlignY=60&descSize=16">
 
 <br>
 
@@ -41,29 +37,31 @@ my programming and problem-solving skills through hands-on practice.
 
 ## ⚡ Technical Skills
 
-### 💻 Programming Languages
+<div align="center">
 
-<p align="center">
+### 💻 Programming
+
 <img src="https://skillicons.dev/icons?i=cpp,python">
-</p>
+
+<br><br>
 
 ### 🌐 Web Development
 
-<p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js">
-</p>
+
+<br><br>
 
 ### 🗄️ Database & Cloud
 
-<p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,firebase">
-</p>
+
+<br><br>
 
 ### 🛠️ Tools & Platforms
 
-<p align="center">
 <img src="https://skillicons.dev/icons?i=git,github">
-</p>
+
+</div>
 
 ---
 
@@ -115,8 +113,10 @@ software applications.
 
 **Arduino • MAX30100 • IoT**
 
-A monitoring system designed to measure pulse rate and SpO₂
-and display readings in real time.
+Real-time monitoring system for measuring pulse rate and SpO₂ using
+a sensor-based embedded system.
+
+**Focus:** IoT • Embedded Systems • Health Monitoring
 
 </td>
 
@@ -126,8 +126,10 @@ and display readings in real time.
 
 **Arduino • Sensors • IoT**
 
-An automated lighting project designed to control street lighting
-using sensor-based conditions.
+Smart lighting system designed to automatically control street lights
+based on environmental and motion conditions.
+
+**Focus:** IoT • Sensors • Automation
 
 </td>
 
@@ -141,8 +143,10 @@ using sensor-based conditions.
 
 **Python • NLP**
 
-A Python-based application for analyzing text sentiment and
-presenting the results visually.
+Python-based application that analyzes text and identifies sentiment
+using natural language processing.
+
+**Focus:** Python • NLP • Data Analysis
 
 </td>
 
@@ -152,8 +156,10 @@ presenting the results visually.
 
 **HTML • CSS • JavaScript**
 
-Interactive web projects focused on responsive design and
-user-friendly interfaces.
+Interactive web projects focused on responsive design, usability,
+and modern user interfaces.
+
+**Focus:** Frontend • UI • JavaScript
 
 </td>
 
@@ -163,50 +169,83 @@ user-friendly interfaces.
 ---
 
 
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=riddhigiri2008&show_icons=true&rank_icon=github&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" width="48%">
+### 📈 Contribution Overview
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riddhigiri2008&layout=compact&hide_border=true&theme=tokyonight" width="48%">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=riddhigiri2008&theme=tokyo-night&hide_border=true&custom_title=Riddhi's%20GitHub%20Activity" alt="Riddhi's GitHub Contribution Activity">
 
-</div>
+<br><br>
 
----
+**GitHub:** [@riddhigiri2008](https://github.com/riddhigiri2008)
 
-## 📈 GitHub Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=riddhigiri2008&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Activity">
+**Focus:** C++ • Python • JavaScript • Cybersecurity • AI • Software Development
 
 </div>
 
 ---
-
 ## 🌱 Currently Learning
 
 <div align="center">
 
-`C++` • `Python` • `Cybersecurity` • `Artificial Intelligence`
-• `Software Development`
+<img src="https://skillicons.dev/icons?i=cpp,python">
+
+<br><br>
+
+`Cybersecurity` • `Artificial Intelligence` • `Software Development`
 
 </div>
 
+
 ---
+
+## 💻 Current Focus
+
+<div align="center">
+
+🔐 Cybersecurity &nbsp; • &nbsp;
+🤖 Artificial Intelligence &nbsp; • &nbsp;
+💻 Software Development
+
+<br><br>
+
+**Learning → Building → Improving**
+
+</div>
 
 ## 🎯 Goals
 
-- Strengthen C++ and problem-solving skills
-- Improve Data Structures and Algorithms
+<table>
+<tr>
+
+<td width="50%">
+
+### 💻 Technical Growth
+
+- Strengthen C++ and Data Structures & Algorithms
+- Improve problem-solving skills
 - Build practical software projects
-- Develop strong cybersecurity knowledge
 - Explore Artificial Intelligence and Machine Learning
+
+</td>
+
+<td width="50%">
+
+### 🔐 Career & Development
+
+- Develop strong cybersecurity knowledge
 - Improve web development skills
 - Contribute to open-source projects
 - Participate in hackathons and technical events
 
+</td>
+
+</tr>
+</table>
 ---
 
 ## 🧰 Tools & Platforms
@@ -215,7 +254,14 @@ user-friendly interfaces.
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode">
 
+<br><br>
+
+`Git` • `GitHub` • `VS Code`
+
 </div>
+
+---
+
 
 ---
 
@@ -227,16 +273,49 @@ user-friendly interfaces.
 <img src="https://img.shields.io/badge/GitHub-riddhigiri2008-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
+<a href="https://www.linkedin.com/in/riddhi-giri-3b43b6386/">
+<img src="https://img.shields.io/badge/LinkedIn-Riddhi%20Giri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+<a href="mailto:riddhigiri2008@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
 </div>
 
 ---
 
 <div align="center">
+### 👀 Profile Visitors
 
-### BUILD • LEARN • IMPROVE 🚀
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=riddhigiri2008&label=Profile%20Views&color=0e75b6&style=flat">
+
+</div>
+
+### 🚀 BUILD • LEARN • IMPROVE
+
+*Turning curiosity into projects and ideas into solutions.*
+
+<br>
+
+**Thanks for visiting my profile!**
+
+</div>
+---
+
+<div align="center">
+---
+
+<div align="center">
+
+### 🚀 BUILD • LEARN • IMPROVE
+
+*Turning curiosity into projects and ideas into solutions.*
+
+<br>
 
 Thanks for visiting my profile!
-
-**Let's build something meaningful.**
 
 </div>
