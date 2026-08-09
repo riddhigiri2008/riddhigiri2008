@@ -162,11 +162,14 @@ user-friendly interfaces.
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=riddhigiri2008&show_icons=true&hide_border=true&theme=transparent">
+<img src="https://github-readme-stats.vercel.app/api?username=riddhigiri2008&show_icons=true&rank_icon=github&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" width="48%">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riddhigiri2008&layout=compact&hide_border=true&theme=tokyonight" width="48%">
 
 </div>
 
